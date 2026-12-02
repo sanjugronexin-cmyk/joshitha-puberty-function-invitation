@@ -25,30 +25,6 @@ export function BlessingsSection() {
     offset: ["start 95%", "end 100%"],
   });
 
-  const tamil1Y = useTransform(
-    headerProgress,
-    [0, 0.05, 0.2, 1],
-    [30, 30, 0, 0],
-  );
-
-  const tamil1Opacity = useTransform(
-    headerProgress,
-    [0, 0.05, 0.2, 1],
-    [0, 0, 1, 1],
-  );
-
-  const tamil2Y = useTransform(
-    headerProgress,
-    [0, 0.1, 0.25, 1],
-    [30, 30, 0, 0],
-  );
-
-  const tamil2Opacity = useTransform(
-    headerProgress,
-    [0, 0.1, 0.25, 1],
-    [0, 0, 1, 1],
-  );
-
   const tamil3Y = useTransform(
     headerProgress,
     [0, 0.15, 0.3, 1],
@@ -175,42 +151,9 @@ export function BlessingsSection() {
         className="relative z-20 px-4 sm:px-8 flex flex-col items-center justify-center gap-2 sm:gap-3 pointer-events-none select-none"
       >
         <motion.img
-          src="/assets/rsvp/presence.png"
-          alt="Tamil blessings heading"
-          loading="eager"
-          decoding="async"
-          draggable={false}
-          style={
-            prefersReduced
-              ? {}
-              : {
-                  y: tamil1Y,
-                  opacity: tamil1Opacity,
-                }
-          }
-          className="block shrink-0 w-[75%] max-w-[360px] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
-        />
-
-        <motion.img
-          src="/assets/rsvp/greet-1.png"
-          alt="Tamil blessings message"
-          loading="eager"
-          decoding="async"
-          draggable={false}
-          style={
-            prefersReduced
-              ? {}
-              : {
-                  y: tamil2Y,
-                  opacity: tamil2Opacity,
-                }
-          }
-          className="block shrink-0 w-[90%] max-w-[440px] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
-        />
-
-        <motion.img
           src="/assets/rsvp/greet-2.png"
-          alt="Tamil invitation message"
+          alt="உங்கள் அன்பும் நல்வாழ்த்துகளும் எங்கள் மகளின் பூப்புனித நீராட்டு விழாவை மேலும் சிறப்பாக்கும்."
+          lang="ta"
           loading="eager"
           decoding="async"
           draggable={false}
@@ -270,26 +213,24 @@ export function BlessingsSection() {
         ref={signoffRef}
         className="relative z-20 mt-2 sm:mt-4 px-4 sm:px-8 flex flex-col items-center justify-center gap-2 sm:gap-3 pointer-events-none select-none"
       >
-        <motion.img
-          src="/assets/rsvp/with-love.png"
-          alt="Tamil closing invitation message"
-          loading="eager"
-          decoding="async"
-          draggable={false}
-          style={
-            prefersReduced
-              ? {}
-              : {
-                  y: tamil4Y,
-                  opacity: tamil4Opacity,
-                }
-          }
-          className="block shrink-0 w-[85%] max-w-[420px] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
-        />
+        <motion.div
+          style={prefersReduced ? {} : { y: tamil4Y, opacity: tamil4Opacity }}
+          className="aspect-[474/58] w-[85%] max-w-[420px] shrink-0 overflow-hidden"
+        >
+          {/* The first 58 pixels contain only the first line of the original artwork. */}
+          <img
+            src="/assets/rsvp/with-love.png"
+            alt="அன்புடன்,"
+            lang="ta"
+            decoding="async"
+            draggable={false}
+            className="block h-auto w-full"
+          />
+        </motion.div>
 
         <motion.img
           src="/assets/rsvp/parents-signoff.png"
-          alt="தங்கள் நல்வரவை எதிர்நோக்கும் வினோத் & கிருஷ்ண பிரியா"
+          alt="தங்கள் நல்வரவை எதிர்நோக்கும் வினோத் &amp; கிருஷ்ண பிரியா"
           lang="ta"
           decoding="async"
           draggable={false}
