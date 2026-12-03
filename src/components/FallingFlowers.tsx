@@ -19,6 +19,12 @@ const flowers = [
   { sprite: "pink", left: 67, size: 20, duration: 29, delay: 10, drift: 31 },
   { sprite: "rose", left: 42, size: 14, duration: 27, delay: -19, drift: 27 },
   { sprite: "yellow", left: 92, size: 14, duration: 32, delay: 17, drift: -27 },
+  { sprite: "pink", left: 16, size: 15, duration: 33, delay: -21, drift: 23 },
+  { sprite: "rose", left: 34, size: 20, duration: 29, delay: -11, drift: -29 },
+  { sprite: "yellow", left: 55, size: 17, duration: 31, delay: -25, drift: 22 },
+  { sprite: "leaf", left: 73, size: 14, duration: 35, delay: -5, drift: -24 },
+  { sprite: "pink", left: 87, size: 18, duration: 28, delay: -13, drift: -28 },
+  { sprite: "leaf", left: 5, size: 17, duration: 32, delay: 6, drift: 29 },
 ] as const;
 
 export function FallingFlowers() {
