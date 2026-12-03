@@ -203,7 +203,8 @@ export function InvitationHeroSection() {
 
           <motion.img
             src="/assets/couple/puperty-greet.png"
-            alt="Tamil invitation message"
+            alt="தங்களை அன்புடன் அழைக்கிறோம்"
+            lang="ta"
             loading="eager"
             decoding="async"
             style={
@@ -214,7 +215,7 @@ export function InvitationHeroSection() {
                     opacity: tamil2Opacity,
                   }
             }
-            className="w-[75%] max-w-[360px] h-auto object-contain will-change-transform"
+            className="aspect-[9/1] w-[75%] max-w-[360px] object-cover will-change-transform"
           />
 
           <motion.img
